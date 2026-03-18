@@ -1,0 +1,91 @@
+{
+    "products":[
+        {
+            "image": "https://picsum.photos/401/101",
+            "category": "braids extension",
+            "model": "braid extension",
+            "oldPrice": 4200,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/201",
+            "category": "braids intention",
+            "model": "Braid extension",
+            "oldPrice": 4000,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/301",
+            "category": "braids extension",
+            "model": "Braid extension",
+            "oldPrice": 4000,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/401",
+            "category": "braids intention",
+            "model": "J99 Braid extension",
+            "oldPrice": 0,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/501",
+            "category": "braids extension",
+            "model": "NK's Braid extension",
+            "oldPrice": 4000,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/601",
+            "category": "braids intention",
+            "model": "wig 08",
+            "oldPrice": 0,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/101",
+            "category": "braids extension",
+            "model": "braid extension",
+            "oldPrice": 4200,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/201",
+            "category": "braids intention",
+            "model": "Braid extension",
+            "oldPrice": 4000,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/301",
+            "category": "braids extension",
+            "model": "Braid extension",
+            "oldPrice": 4000,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/401",
+            "category": "braids intention",
+            "model": "J99 Braid extension",
+            "oldPrice": 0,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/501",
+            "category": "braids extension",
+            "model": "NK's Braid extension",
+            "oldPrice": 4000,
+            "newPrice": 3000
+        },
+        {
+            "image": "https://picsum.photos/401/601",
+            "category": "braids intention",
+            "model": "wig 08",
+            "oldPrice": 0,
+            "newPrice": 3000
+        }
+
+
+    ]
+    
+}

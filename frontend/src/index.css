@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #E49E00;
+  --font-roboto: "Roboto", sans-serif;
+  --border-l: 12px solid bg-red-500;
+  --border-r: 12px solid bg-red-500;
+  --border-t: 12px solid bg-primary;
+}
+
+@layer base{
+  body {
+    @apply font-roboto;
+  }
+}
+
+@layer component{
+  .btn{
+    @apply bg-primary text-white py-3 px-4 cursor-pointer rounded-md hover:bg-primary/80 ;
+  }
+  
+}
+
+@utility container {
+  @apply md:px-[3rem]
+}
